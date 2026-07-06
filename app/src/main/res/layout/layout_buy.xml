@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="150dp"
+    android:layout_marginTop="24dp"
+    android:layout_marginBottom="24dp"
+
+    app:cardBackgroundColor="#1C5B45"
+    app:cardCornerRadius="2dp"
+    app:strokeColor="#FFFFFF"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Верхняя серая плашка -->
+
+        <View
+            android:id="@+id/headerBackground"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:background="#3F4A47"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Заголовок -->
+
+        <TextView
+            android:id="@+id/tvBuyTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Купить Reigns: The Witcher"
+            android:textColor="#BFC4C1"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            app:layout_constraintStart_toStartOf="@id/headerBackground"
+            app:layout_constraintTop_toTopOf="@id/headerBackground"
+            app:layout_constraintBottom_toBottomOf="@id/headerBackground"/>
+
+        <!-- Цена -->
+
+        <TextView
+            android:id="@+id/tvPrice"
+            android:layout_width="80dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="16dp"
+            android:background="#ECECEC"
+            android:gravity="center"
+            android:text="410 ₽"
+            android:textColor="#171717"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnBuy"/>
+
+        <!-- Кнопка -->
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnBuy"
+            android:layout_width="96dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/del_bg"
+            android:text="Купить"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
